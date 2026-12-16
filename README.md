@@ -73,7 +73,7 @@ A quick visual sandbox for sketching optical layouts and checking ray paths, pol
 An optical breadboard and layout environment inside **[LabCanvas](https://www.labcanvas.com)** for arranging sources, lenses, and optical tables and sending setups straight into figures, slides, or posters.
 
 <p align="center">
-  <img src="labcanvas/Screenshot 2026-12-16 100200.png" width="750" alt="LabCanvas Optics Workbench Overview">
+  <img src="Labcanvas/Screenshot 2026-12-16 163147.png" width="750" alt="LabCanvas Optics Workbench Overview">
   <br>
   <em>Figure 5: LabCanvas Optics breadboard view showing a source, lens, and beam path on an optical table.</em>
 </p>
