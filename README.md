@@ -1,16 +1,16 @@
-# Optical Sandboxes: OpticalSetup vs. OpticSketcher
+# Optical Sandboxes: OpticalSetup vs. OpticSketcher vs. LabCanvas Optics
 
-A comparison and reference repository for exploring two free, browser-based optical sandboxes **[OpticalSetup](https://opticalsetup.com)** and **[OpticSketcher](https://opticsketcher.com)** used for rapid layout sketching, ray-tracing checks, and early concept validation before moving to full-scale CAD or heavyweight subscription simulation suites like **3DOptix**.
+A comparison and reference repository for exploring three browser-based optical tools—**[OpticalSetup](https://opticalsetup.com)**, **[OpticSketcher](https://opticsketcher.com)**, and **[LabCanvas Optics](https://www.labcanvas.com)**—used for sketching optical layouts, checking beam paths, and building figures before moving to full-scale CAD or heavyweight simulation suites like **3DOptix**.
 
 ## Quick Comparison
 
-| Feature / Aspect | **OpticalSetup** (`opticalsetup.com`) | **OpticSketcher** (`opticsketcher.com`) |
-| :--- | :--- | :--- |
-| **Workspace** | 2D optical workbench with direct manipulation and tuning handles | Sketch canvas with 2D grid, 3D spatial view, and mobile access |
-| **Physics & Simulation** | Live ray tracing (refraction, reflection, dispersion) across 60+ elements; detectors for power, spectra, polarization, and pulse timing | Real-time ray tracing, dispersion, polarisation (Stokes/Mueller, waveplates, Faraday rotation, Poincaré spheres), plus **Fields** (Gaussian beams, diffraction, interference fringes) |
-| **Analysis & Readouts** | Detector outputs with documented model limits in the wiki | Spot diagrams, spectra, time traces, Poincaré spheres, and parameter sweeps/optimization (for signed-in users) |
-| **Exports & Sharing** | Vector SVG, PNG, looping GIF animations, JSON save/open, and self-contained share links | SVG, PNG, 3D GLB exports, and live share links |
-| **Offline & License** | GNU GPL v3 or later; installable as a PWA/app for offline use | Free browser/cloud tool supporting 2D/3D exploration |
+| Feature / Aspect | **OpticalSetup** (`opticalsetup.com`) | **OpticSketcher** (`opticsketcher.com`) | **LabCanvas Optics** (`labcanvas.com`) |
+| :--- | :--- | :--- | :--- |
+| **Workspace & Role** | 2D optical workbench with direct manipulation and tuning handles | Sketch canvas with 2D grid, 3D spatial view, and mobile access | 3D optical table inside a broader scientific figure, slide, and poster suite |
+| **Physics & Simulation** | Live ray tracing (refraction, reflection, dispersion) across 60+ elements; detectors for power, spectra, polarization, and pulse timing | Real-time ray tracing, dispersion, polarization (Stokes/Mueller, waveplates, Faraday rotation, Poincaré spheres), plus **Fields** (Gaussian beams, diffraction, interference fringes) | 3D optical table with beams/rays, glass reflections, interference, and UV/IR toggles alongside lab hardware parts (sources, lenses, breadboards) |
+| **Analysis & Readouts** | Detector outputs with documented model limits in the wiki | Spot diagrams, spectra, time traces, Poincaré spheres, and parameter sweeps/optimization (for signed-in users) | Live ray/beam inspection on the optical breadboard with direct integration into LabCanvas figures, slides, and posters |
+| **Exports & Sharing** | Vector SVG, PNG, looping GIF animations, JSON save/open, and self-contained share links | SVG, PNG, 3D GLB exports, and live share links | Add setups directly to the LabCanvas figure/slide/poster canvas; image/figure export options depend on plan |
+| **Best Fit** | Fast 2D ray-tracing whiteboard, offline PWA use, and looping GIF demos | 2D/3D layout checks, wave/field & polarization inspection, and 3D GLB exports | Publication-ready lab diagrams, posters, and slides where optical tables sit alongside graphs and scientific illustrations |
 
 ---
 
@@ -44,7 +44,7 @@ I use [OpticalSetup](https://opticalsetup.com) as an **interactive physics white
 
 ## OpticSketcher
 
-A quick visual sandbox for sketching optical layouts and checking ray paths, polarisation, and wave/field behaviour using **[OpticSketcher](https://opticsketcher.com)**.
+A quick visual sandbox for sketching optical layouts and checking ray paths, polarization, and wave/field behaviour using **[OpticSketcher](https://opticsketcher.com)**.
 
 <p align="center">
   <img src="Opticsketcher/Screenshot 2026-12-16 100200.png" width="750" alt="OpticSketcher Workbench Overview">
@@ -68,13 +68,42 @@ A quick visual sandbox for sketching optical layouts and checking ray paths, pol
 
 ---
 
+## LabCanvas Optics
+
+An optical breadboard and layout environment inside **[LabCanvas](https://www.labcanvas.com)** for arranging sources, lenses, and optical tables and sending setups straight into figures, slides, or posters.
+
+<p align="center">
+  <img src="labcanvas/Screenshot 2026-12-16 100200.png" width="750" alt="LabCanvas Optics Workbench Overview">
+  <br>
+  <em>Figure 5: LabCanvas Optics breadboard view showing a source, lens, and beam path on an optical table.</em>
+</p>
+
+### Why LabCanvas Optics?
+
+- **Breadboard-Style Layout:** Arrange lasers, mounts, lenses, and optical tables (`Size`, `Holes`, `Finish`) with beam/ray controls in a clean lab-table interface.
+- **Unified Figure & Deck Workflow:** Built into a wider scientific workspace with figures, graphs, 3D objects, slides, and posters so setups can move directly into presentation or report layouts without re-drawing everything from scratch.
+- **Visual Documentation:** Great for capturing clean optical table views and animations for lab notes, slides, and side-by-side tool comparisons.
+
+### Interactive Layout Demo
+
+<p align="center">
+  <img src="labcanvas/Recording2026-12-16095608-ezgif.com-optimize.gif" width="750" alt="LabCanvas Optics Interactive Simulation">
+  <br>
+  <em>Figure 6: Real-time updates while working on the LabCanvas Optics table.</em>
+</p>
+
+---
+
 ## Repository Structure
 
 ```text
 ├── README.md
-├── Opticalsetup1/
+├── Opticalsetup/
 │   ├── Screenshot 2026-12-10 154141.png
 │   └── Recording2026-12-10152024-ezgif.com-optimize (1).gif
-└── Opticsketcher/
+├── Opticsketcher/
+│   ├── Screenshot 2026-12-16 100200.png
+│   └── Recording2026-12-16095608-ezgif.com-optimize.gif
+└── labcanvas/
     ├── Screenshot 2026-12-16 100200.png
     └── Recording2026-12-16095608-ezgif.com-optimize.gif
