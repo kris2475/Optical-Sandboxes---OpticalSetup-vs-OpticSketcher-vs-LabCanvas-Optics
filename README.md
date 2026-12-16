@@ -104,6 +104,6 @@ An optical breadboard and layout environment inside **[LabCanvas](https://www.la
 ├── Opticsketcher/
 │   ├── Screenshot 2026-12-16 100200.png
 │   └── Recording2026-12-16095608-ezgif.com-optimize.gif
-└── labcanvas/
+└── Labcanvas/
     ├── Screenshot 2026-12-16 100200.png
     └── Recording2026-12-16095608-ezgif.com-optimize.gif
