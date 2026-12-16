@@ -44,7 +44,7 @@ I use [OpticalSetup](https://opticalsetup.com) as an **interactive physics white
 
 ## OpticSketcher
 
-A quick visual sandbox for sketching optical layouts and checking ray paths, polarization, and wave/field behaviour using **[OpticSketcher](https://opticsketcher.com)**.
+A quick visual sandbox for sketching optical layouts and checking ray paths, polarisation, and wave/field behaviour using **[OpticSketcher](https://opticsketcher.com)**.
 
 <p align="center">
   <img src="Opticsketcher/Screenshot 2026-12-16 100200.png" width="750" alt="OpticSketcher Workbench Overview">
