@@ -72,7 +72,7 @@ A quick visual sandbox for sketching optical layouts and checking ray paths, pol
 
 ```text
 ├── README.md
-├── Opticalsetup/
+├── Opticalsetup1/
 │   ├── Screenshot 2026-12-10 154141.png
 │   └── Recording2026-12-10152024-ezgif.com-optimize (1).gif
 └── Opticsketcher/
