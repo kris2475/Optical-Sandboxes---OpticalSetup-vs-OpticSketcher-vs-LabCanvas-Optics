@@ -81,7 +81,7 @@ An optical breadboard and layout environment inside **[LabCanvas](https://www.la
 ### Why LabCanvas Optics?
 
 - **Breadboard-Style Layout:** Arrange lasers, mounts, lenses, and optical tables (`Size`, `Holes`, `Finish`) with beam/ray controls in a clean lab-table interface.
-- **Electrical & Optoelectronic Ecosystem:** Unlike pure optics sandboxes, LabCanvas pairs optical setups with electrical and device generators—such as transistors/FETs, memristors, LEDs, photodetectors, batteries, electrochemical cells, and field/carrier effects—making it handy for optoelectronics, sensors, and mixed lab diagrams.
+- **Electrical & Optoelectronic Ecosystem:** Unlike pure optics sandboxes, LabCanvas pairs optical setups with electrical and device generators - such as transistors/FETs, memristors, LEDs, photodetectors, batteries, electrochemical cells, and field/carrier effects - making it handy for optoelectronics, sensors, and mixed lab diagrams.
 - **Unified Figure & Deck Workflow:** Built into a wider scientific workspace with figures, graphs, 3D objects, slides, and posters so setups can move directly into presentation or report layouts without re-drawing everything from scratch.
 - **Visual Documentation:** Great for capturing clean optical table views and animations for lab notes, slides, and side-by-side tool comparisons.
 
