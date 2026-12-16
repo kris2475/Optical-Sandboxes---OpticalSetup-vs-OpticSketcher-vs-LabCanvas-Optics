@@ -7,7 +7,7 @@ A comparison and reference repository for exploring two free, browser-based opti
 | Feature / Aspect | **OpticalSetup** (`opticalsetup.com`) | **OpticSketcher** (`opticsketcher.com`) |
 | :--- | :--- | :--- |
 | **Workspace** | 2D optical workbench with direct manipulation and tuning handles | Sketch canvas with 2D grid, 3D spatial view, and mobile access |
-| **Physics & Simulation** | Live ray tracing (refraction, reflection, dispersion) across 60+ elements; detectors for power, spectra, polarization, and pulse timing | Real-time ray tracing, dispersion, polarization (Stokes/Mueller, waveplates, Faraday rotation, Poincaré spheres), plus **Fields** (Gaussian beams, diffraction, interference fringes) |
+| **Physics & Simulation** | Live ray tracing (refraction, reflection, dispersion) across 60+ elements; detectors for power, spectra, polarization, and pulse timing | Real-time ray tracing, dispersion, polarisation (Stokes/Mueller, waveplates, Faraday rotation, Poincaré spheres), plus **Fields** (Gaussian beams, diffraction, interference fringes) |
 | **Analysis & Readouts** | Detector outputs with documented model limits in the wiki | Spot diagrams, spectra, time traces, Poincaré spheres, and parameter sweeps/optimization (for signed-in users) |
 | **Exports & Sharing** | Vector SVG, PNG, looping GIF animations, JSON save/open, and self-contained share links | SVG, PNG, 3D GLB exports, and live share links |
 | **Offline & License** | GNU GPL v3 or later; installable as a PWA/app for offline use | Free browser/cloud tool supporting 2D/3D exploration |
