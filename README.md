@@ -1,6 +1,6 @@
 # Optical Sandboxes: OpticalSetup vs. OpticSketcher vs. LabCanvas Optics
 
-A comparison and reference repository for exploring three browser-based optical tools—**[OpticalSetup](https://opticalsetup.com)**, **[OpticSketcher](https://opticsketcher.com)**, and **[LabCanvas Optics](https://www.labcanvas.com)**—used for sketching optical layouts, checking beam paths, and building figures before moving to full-scale CAD or heavyweight simulation suites like **3DOptix**.
+A comparison and reference repository for exploring three browser-based optical tools **[OpticalSetup](https://opticalsetup.com)**, **[OpticSketcher](https://opticsketcher.com)**, and **[LabCanvas Optics](https://www.labcanvas.com)** used for sketching optical layouts, checking beam paths, and building figures before moving to full-scale CAD or heavyweight simulation suites like **3DOptix**.
 
 ## Quick Comparison
 
