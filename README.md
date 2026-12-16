@@ -87,7 +87,7 @@ An optical breadboard and layout environment inside **[LabCanvas](https://www.la
 ### Interactive Layout Demo
 
 <p align="center">
-  <img src="labcanvas/Recording2026-12-16095608-ezgif.com-optimize.gif" width="750" alt="LabCanvas Optics Interactive Simulation">
+  <img src="Labcanvas/Recording2026-12-16163343-ezgif.com-optimize.gif" width="750" alt="LabCanvas Optics Interactive Simulation">
   <br>
   <em>Figure 6: Real-time updates while working on the LabCanvas Optics table.</em>
 </p>
