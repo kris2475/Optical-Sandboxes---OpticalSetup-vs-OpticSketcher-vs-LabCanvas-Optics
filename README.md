@@ -1,6 +1,6 @@
 # Optical Sandboxes: OpticalSetup vs. OpticSketcher
 
-A comparison and reference repository for exploring two free, browser-based optical sandboxes **[OpticalSetup](https://opticalsetup.com)** and **[OpticSketcher](https://opticsketcher.com)** used for rapid layout sketching, ray-tracing checks, and early concept validation before moving to full-scale CAD or heavyweight simulation suites like **3DOptix**.
+A comparison and reference repository for exploring two free, browser-based optical sandboxes **[OpticalSetup](https://opticalsetup.com)** and **[OpticSketcher](https://opticsketcher.com)** used for rapid layout sketching, ray-tracing checks, and early concept validation before moving to full-scale CAD or heavyweight subscription simulation suites like **3DOptix**.
 
 ## Quick Comparison
 
